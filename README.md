@@ -1,74 +1,18 @@
-# Hi, I'm Mison Khatiwada 👋
-**Student & Aspiring Developer** | Nepal 🇳🇵  
-Learning every day, building one step at a time. 🚀
+# 💫 About Me:
+Learning Java<br>Currently upskilling Cyber Security 
+
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mison-khatiwada-5b358030a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mesonkhatiwada@gmail.com) 
+
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=misonkhatiwada&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=misonkhatiwada&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=misonkhatiwada&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=misonkhatiwada&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🛠️ Tech Stack
-
-**Languages**  
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-
-**Database**  
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=mesonkhatiwada&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF)](https://git.io/streak-stats)
-
-</div>
-
-<details>
-<summary>📈 Contribution Stats</summary>
-<br>
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mesonkhatiwada&show_icons=true&theme=dark&hide_border=true&title_color=FFFFFF&icon_color=FFFFFF&text_color=CCCCCC&bg_color=000000)](https://github.com/mesonkhatiwada)
-
-</details>
-
-<details>
-<summary>💻 Most Used Languages</summary>
-<br>
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mesonkhatiwada&layout=compact&theme=dark&text_color=FFFFFF&bg_color=000000&border_color=333333)](https://github.com/mesonkhatiwada)
-
-</details>
-
----
-
-## 🎯 Current Focus
-
-📱 Building responsive web applications  
-⚡ Performance optimization and best practices  
-🔐 Authentication and secure API design  
-🧠 Learning C++ — exploring low-level programming and memory management
-
----
-
-## 📚 Currently Learning
-
-<div align="center">
-
-![C++](https://img.shields.io/badge/Learning-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white&labelColor=000000)
-
-</div>
-
-> *Diving into C++ to strengthen fundamentals in systems programming, memory management, and performance-critical code.*
-
----
-
-<div align="center">
-
-**Connect with me**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meson-khaiwada)
-[![Email](https://img.shields.io/badge/Email-0A0A0A?style=flat-square&logo=gmail&logoColor=white)](mailto:mesonkhatiwada@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=mesonkhatiwada&color=ffffff&style=flat-square&label=VIEWS)
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
